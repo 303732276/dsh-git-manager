@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git 管理",
+    "description": "在右侧栏指南页新增「Git 管理」入口：查看工作区仓库的分支、领先/落后状态、改动文件与最近提交，并可在面板中暂存、取消暂存、提交、拉取和推送。仓库不在 Harness 进程工作目录时，请配置 repoPath。",
+    "detail": "docs/DETAIL.md"
+  }
+}

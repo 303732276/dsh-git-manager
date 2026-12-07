@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Git manager",
+    "description": "Adds a Git manager page to the right sidebar's guide: shows the workspace repository's branch, ahead/behind state, changed files and recent commits, and stages, unstages, commits, pulls and pushes from the panel. Configure repoPath when the repository is not the Harness process working directory.",
+    "detail": "docs/DETAIL.md"
+  }
+}
