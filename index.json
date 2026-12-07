@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "title": { "en": "303732276's DSH plugins", "zh": "303732276 的 DSH 插件" },
+  "description": { "en": "Personal DSH plugin index.", "zh": "个人 DSH 插件索引。" },
+  "metadata": {
+    "categories": { "devtools": { "title": { "en": "Developer tools", "zh": "开发工具" } } },
+    "labels": { "git": { "title": { "en": "Git" } } }
+  },
+  "plugins": [
+    {
+      "name": "dsh-git-manager",
+      "title": { "en": "Git manager", "zh": "Git 管理" },
+      "description": { "en": "VS-style Git changes panel as a right-sidebar tab: branch switch, stage, commit, push, pull, stashes, per-file diff and history, AI commit messages.", "zh": "右侧栏 VS 风格「Git 更改」面板：分支切换、暂存、提交、推送、拉取、储藏，单文件差异与历史，AI 生成提交信息。" },
+      "author": "303732276",
+      "homepage": "https://github.com/303732276/dsh-git-manager",
+      "repository": { "url": "https://github.com/303732276/dsh-git-manager" },
+      "metadata": { "category": "devtools", "keywords": ["git", "commit", "changes", "Git管理", "提交"], "labels": ["git"] },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1765094800,
+          "source": { "type": "git", "url": "https://github.com/303732276/dsh-git-manager", "commit": "2e2902d83ca836e9cd026e23264849cb80472120" },
+          "engines": { "dsh": "~0.2.2" }
+        }
+      ]
+    }
+  ]
+}
