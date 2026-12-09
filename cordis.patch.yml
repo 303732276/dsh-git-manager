@@ -1,6 +1,5 @@
 ﻿- insert:
     - id: git-manager
-      name: 'dsh-git-manager'
-      config:
-        repoPath: 'E:\FangYiWork\TuErQi_FuNeng_Mes\Code'
+      name: '@303732276/dsh-git-manager'
+      config: {}
 

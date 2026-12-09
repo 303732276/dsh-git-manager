@@ -10,13 +10,13 @@
  * list below; an info bar reports fetch/pull results.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-git-manager',
+  id: '@303732276/dsh-git-manager',
   factory(require) {
     const React = require('react')
     const h = React.createElement
 
     const NS = 'gitManager'
-    const TAB_ID = 'dsh-git-manager'
+    const TAB_ID = '@303732276/dsh-git-manager'
     const TAB_KIND = 'git-manager'
 
     const DICTS = {
