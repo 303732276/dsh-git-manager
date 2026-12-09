@@ -17,6 +17,12 @@
       "metadata": { "category": "devtools", "keywords": ["git", "commit", "changes", "Git管理", "提交"], "labels": ["git"] },
       "versions": [
         {
+          "version": "1.2.0",
+          "publishTimestamp": 1765248000,
+          "source": { "type": "git", "url": "https://github.com/303732276/dsh-git-manager", "commit": "02b982db687ce688293491a5428171429d069548" },
+          "engines": { "dsh": "~0.2.2" }
+        },
+        {
           "version": "1.1.0",
           "publishTimestamp": 1765094800,
           "source": { "type": "git", "url": "https://github.com/303732276/dsh-git-manager", "commit": "2e2902d83ca836e9cd026e23264849cb80472120" },
